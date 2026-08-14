@@ -65,19 +65,20 @@ The script logs cache hits, cache refreshes, endpoint discovery, successful rewr
 
 ## Screenshots
 
-### Default NuGet download link
+### Before: the default NuGet download is broken
 
-The standard **Download package** link:
+NuGet.org displays its standard **Download package** link:
 
 ![Default NuGet Download package link](screenshots/nuget-default-download-button.png)
 
-In the affected environment, that link leads to a failed download:
+In the affected environment, selecting that link results in a failed download:
 
 ![Failed default NuGet package download](screenshots/nuget-default-download-failure.png)
 
-### Successful CFS download
+### After: the userscript downloads through CFS
 
-With the userscript enabled, the package downloads successfully through CFS:
+The userscript rewrites the link to the discovered CFS flat-container URL. The
+same package then downloads successfully:
 
 ![Package downloaded successfully through CFS](screenshots/cfs-download-success.png)
 
