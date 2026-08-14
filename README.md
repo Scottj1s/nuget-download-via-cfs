@@ -65,7 +65,24 @@ The script logs cache hits, cache refreshes, endpoint discovery, successful rewr
 
 ## Screenshots
 
-Screenshots are stored in [`screenshots`](screenshots/). See the folder README for the capture checklist.
+### Default NuGet download link
+
+The standard **Download package** link:
+
+![Default NuGet Download package link](screenshots/nuget-default-download-button.png)
+
+In the affected environment, that link leads to a failed download:
+
+![Failed default NuGet package download](screenshots/nuget-default-download-failure.png)
+
+### Download via CFS
+
+With the userscript enabled, the link is rewritten and highlighted:
+
+![Green Download via CFS link](screenshots/download-via-cfs-button.png)
+
+The original images and descriptions are available in the
+[`screenshots`](screenshots/) folder.
 
 ## Development
 
@@ -85,4 +102,3 @@ Open the Tampermonkey dashboard, locate **NuGet Download via CFS**, and remove o
 ## License
 
 [MIT](LICENSE)
-

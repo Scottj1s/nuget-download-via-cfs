@@ -1,9 +1,14 @@
 # Screenshots
 
-Add browser captures using these filenames:
+## Default NuGet download link
 
-- `nuget-download-via-cfs.png` - a NuGet package page showing the green **Download via CFS** link
-- `console-diagnostics.png` - developer console output filtered to `[NuGet CFS]`
+[`nuget-default-download-button.png`](nuget-default-download-button.png)
+shows the standard NuGet **Download package** link.
 
-Capture only public package information. Crop or redact unrelated browser tabs, profiles, extensions, and account details before committing images.
+[`nuget-default-download-failure.png`](nuget-default-download-failure.png)
+shows the resulting failed download page in the affected environment.
 
+## Userscript result
+
+[`download-via-cfs-button.png`](download-via-cfs-button.png) shows the green
+**Download via CFS** link after the userscript rewrites the target URL.
