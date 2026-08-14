@@ -75,11 +75,11 @@ In the affected environment, that link leads to a failed download:
 
 ![Failed default NuGet package download](screenshots/nuget-default-download-failure.png)
 
-### Download via CFS
+### Successful CFS download
 
-With the userscript enabled, the link is rewritten and highlighted:
+With the userscript enabled, the package downloads successfully through CFS:
 
-![Green Download via CFS link](screenshots/download-via-cfs-button.png)
+![Package downloaded successfully through CFS](screenshots/cfs-download-success.png)
 
 The original images and descriptions are available in the
 [`screenshots`](screenshots/) folder.

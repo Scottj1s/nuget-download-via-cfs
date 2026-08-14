@@ -8,7 +8,8 @@ shows the standard NuGet **Download package** link.
 [`nuget-default-download-failure.png`](nuget-default-download-failure.png)
 shows the resulting failed download page in the affected environment.
 
-## Userscript result
+## Successful CFS download
 
-[`download-via-cfs-button.png`](download-via-cfs-button.png) shows the green
-**Download via CFS** link after the userscript rewrites the target URL.
+[`cfs-download-success.png`](cfs-download-success.png) shows the package
+downloaded successfully through CFS after the userscript rewrites the target
+URL.
